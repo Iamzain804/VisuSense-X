@@ -1,0 +1,22 @@
+# VisuSenseX Project Requirements
+# Core dependencies for Face Detection, Emotion Detection, and Hand/Body Detection
+# Python Version: 3.10.11 (or compatible 3.7+)
+
+
+# Computer Vision and Image Processing
+opencv-python
+numpy
+
+# MediaPipe for Face, Hand, and Pose Detection
+# Try these versions in order if installation fails:
+mediapipe
+# Alternative: mediapipe==0.9.3.0
+# Alternative: mediapipe==0.10.0
+
+# Logging and Utilities
+typing-extensions
+
+# Optional: For advanced body detection (uncomment if needed)
+# ultralytics>=8.0.0
+# torch>=1.13.0
+# torchvision>=0.14.0  
